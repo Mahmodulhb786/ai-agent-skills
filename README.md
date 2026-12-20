@@ -31,7 +31,7 @@ Each folder contains a **free lite version** you can try today. Full versions, w
 | **Product Conversion Leak Auditor** | Cursor | Visitors reach checkout and disappear | [Lite version](skills/product-conversion-leak-auditor/SKILL.md) | 
 | **Instagram Claude Automation** | Claude | You post inconsistently and run out of content ideas | [Lite version](skills/instagram-claude-automation/SKILL.md) |  
 
-> **New:** Turn one idea into a week of Instagram hooks, Reel scripts and captions with the Instagram Claude Automation lite skill above. Want more free AI skills, tools and the AI Spotlight newsletter? Visit [getaispotlight.com](https://getaispotlight.com/?utm_source=github&utm_medium=readme&utm_campaign=instagram-claude-automation).
+> **New:** Turn one idea into a week of Instagram hooks, Reel scripts and captions with the Instagram Claude Automation lite skill above. Want more free AI skills, tools and the AI Spotlight newsletter? Visit [getaispotlight.com](https://getaispotlight.com/?utm_source=github&utm_medium=readme&utm_campaign=instagram-claude-automation) or join the [free AI Spotlight newsletter](https://getaispotlight.substack.com/?utm_source=github&utm_medium=readme&utm_campaign=instagram-claude-automation).
 
 ## Quick start
 
@@ -58,7 +58,7 @@ Each folder contains a **free lite version** you can try today. Full versions, w
 
 Civil engineer by training, AI builder by obsession. I run **AI Spotlight**, a practical AI newsletter for students, creators, professionals and small businesses, and **WealthMint**, a money newsletter.
 
-- Newsletter: [getaispotlight.com](https://getaispotlight.com)
+- Newsletter: [getaispotlight.substack.com](https://getaispotlight.substack.com/?utm_source=github&utm_medium=readme&utm_campaign=ai-agent-skills)
 - Skills store: [PromptBase @aispotlight](https://promptbase.com/profile/aispotlight)
 - X: [@ermahmodul](https://x.com/ermahmodul)
 
