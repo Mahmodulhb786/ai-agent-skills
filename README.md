@@ -28,7 +28,10 @@ Each folder contains a **free lite version** you can try today. Full versions, w
 | **Bad Review Rescue** | Claude | A 1-star review is costing you customers | [Lite version](skills/bad-review-rescue/SKILL.md) |
 | **Humanize Product Copy** | Claude | Your listings read like a robot wrote them | [Lite version](skills/humanize-product-copy/SKILL.md) |
 | **Printable Pack Launch** | ChatGPT | Parents cannot find your printable pack | [Lite version](skills/printable-pack-launch/SKILL.md) |
-| **Product Conversion Leak Auditor** | Cursor | Visitors reach checkout and disappear | [Lite version](skills/product-conversion-leak-auditor/SKILL.md) |
+| **Product Conversion Leak Auditor** | Cursor | Visitors reach checkout and disappear | [Lite version](skills/product-conversion-leak-auditor/SKILL.md) | 
+| **Instagram Claude Automation** | Claude | You post inconsistently and run out of content ideas | [Lite version](skills/instagram-claude-automation/SKILL.md) |  
+
+> **New:** Turn one idea into a week of Instagram hooks, Reel scripts and captions with the Instagram Claude Automation lite skill above. Want more free AI skills, tools and the AI Spotlight newsletter? Visit [getaispotlight.com](https://getaispotlight.com/?utm_source=github&utm_medium=readme&utm_campaign=instagram-claude-automation).
 
 ## Quick start
 
