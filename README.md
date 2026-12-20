@@ -4,7 +4,7 @@
 
 **Practical, tested agent skills for Claude, ChatGPT and Cursor.**
 
-Built by **Mahmodul**, civil engineer and founder of [AI Spotlight](https://getaispotlight.com).
+Built by **Er Mahmodul**, civil engineer and founder of [AI Spotlight](https://getaispotlight.com).
 
 [![Claude](https://img.shields.io/badge/Claude-Skills-7C3AED?style=flat-square)](#skills)
 [![ChatGPT](https://img.shields.io/badge/ChatGPT-Skills-10A37F?style=flat-square)](#skills)
